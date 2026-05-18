@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>The 15-Minute Solo Travel Confidence Blueprint   For the woman who is done letting other people's fear make her decisions</title>
+<title>The 15-Minute Solo Travel Confidence Blueprint — Kairos Destinara</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700;800&family=Jim+Nightshade&family=Sacramento&display=swap');
 *{margin:0;padding:0;box-sizing:border-box}
@@ -53,11 +53,11 @@ html,body{height:100%;overflow:hidden;background:#2C2C2C;font-family:'Abhaya Lib
 .c-stat-n{font-family:'Sacramento',cursive;font-size:28px;color:var(--charcoal);font-weight:700;line-height:1}
 .c-stat-l{font-family:'Abhaya Libre',sans-serif;font-size:7px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--charcoal);opacity:0.7;margin-top:1px}
 .c-stat-div{width:1px;height:20px;background:rgba(44,44,44,0.2)}
-/* How it works   white box, centred */
+/* How it works — white box, centred */
 .how-label{font-family:'Abhaya Libre',sans-serif;font-size:8px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
 .how-item{font-family:'Abhaya Libre',sans-serif;font-size:11px;color:var(--charcoal);line-height:1.85}
 
-/* ── PAGE HEADERS   always sage green ── */
+/* ── PAGE HEADERS — always sage green ── */
 .ph{background:var(--sage);padding:14px 28px 12px;flex-shrink:0}
 .pl{font-family:'Abhaya Libre',sans-serif;font-size:8px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:3px}
 .pt{font-family:'Abhaya Libre',serif;font-weight:400;font-size:19px;color:var(--white);line-height:1.22}
@@ -74,7 +74,7 @@ html,body{height:100%;overflow:hidden;background:#2C2C2C;font-family:'Abhaya Lib
 /* ── EXERCISE CARD ── */
 .ec{border:1px solid var(--border);padding:11px 13px;background:var(--off-white);position:relative;flex-shrink:0}
 .eb{font-family:'Abhaya Libre',serif;font-weight:500;font-size:12.5px;color:var(--charcoal);display:block;margin-bottom:6px}
-/* Sacramento number dot   smaller than before */
+/* Sacramento number dot — smaller than before */
 .exnum{font-family:'Sacramento',cursive;font-size:17px;color:var(--sage);line-height:1;display:inline-block;margin-right:3px;vertical-align:middle}
 
 /* ── SELECT GRID ── */
@@ -109,15 +109,15 @@ html,body{height:100%;overflow:hidden;background:#2C2C2C;font-family:'Abhaya Lib
 .de:hover{transform:scale(1.15);opacity:1}
 .de.on{opacity:1}
 
-/* ── QUESTION CARD   with bordered ask/mean labels ── */
+/* ── QUESTION CARD — with bordered ask/mean labels ── */
 .qcard{border:1px solid var(--border);padding:8px 11px 9px;background:var(--white);flex-shrink:0}
-/* number   smaller */
+/* number — smaller */
 .qnum{font-family:'Sacramento',cursive;font-size:15px;color:var(--sage);line-height:1;display:inline-block;margin-right:3px;vertical-align:middle}
-/* "They ask"   bordered box */
+/* "They ask" — bordered box */
 .qask-wrap{border:1px solid var(--border);padding:5px 9px;margin-bottom:5px}
 .qask-label{font-family:'Abhaya Libre',sans-serif;font-size:8px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:2px}
 .qask{font-family:'Abhaya Libre',serif;font-weight:600;font-size:13px;color:var(--charcoal);line-height:1.3}
-/* "What they really mean"   bordered box */
+/* "What they really mean" — bordered box */
 .qmean-wrap{border:1px solid var(--border);padding:5px 9px;margin-bottom:6px}
 .qmean-label{font-family:'Abhaya Libre',sans-serif;font-size:8px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--sage-dark);display:block;margin-bottom:2px}
 .qmean{font-family:'Abhaya Libre',serif;font-style:italic;font-size:11px;color:var(--sage-dark);line-height:1.4}
@@ -212,7 +212,7 @@ html,body{height:100%;overflow:hidden;background:#2C2C2C;font-family:'Abhaya Lib
 <body>
 <div class="shell">
   <div class="headline">
-    <div class="hl-title">The 15-Minute Solo Travel <em>Confidence Blueprint</em></div>
+    <div class="hl-title">The 15-Minute <em>Confidence Blueprint</em></div>
     <div class="hl-right">
       <div class="hl-prog-bg"><div class="hl-prog-fill" id="prog-fill" style="width:0%"></div></div>
       <div class="hl-count" id="prog-count">1 / 16</div>
@@ -271,18 +271,12 @@ function rFlip(){const pw=document.getElementById('page-wrap');const fc=getFC();
 function SG(g,items){
   return`<div class="sg">${items.map(t=>`<div class="so${sel[g]===t.id?' on':''}" onclick="pick('${g}','${t.id}')"><div class="sl">${t.l}</div><div class="sd">${t.d}</div></div>`).join('')}</div>`;
 }
-function MG(g,items,cols){
-  var wrap=cols?'<div style="display:grid;grid-template-columns:repeat('+cols+',1fr);gap:5px">':"<div class=\"mg\">";
-  var inner=items.map(function(t){
-    var o=(multi[g]||[]).includes(t.id);
-    var svg=o?'<svg width="8" height="8" viewBox="0 0 12 12" fill="none"><path d="M2 6.5L4.5 9L10 3" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>':''
-    return '<div class="mo'+(o?' on':'')+'" onclick="tm(\''+ g +'\',\''+ t.id +'\')">'+'<div class="mc'+(o?' on':'')+'">'+svg+'</div><span>'+t.l+'</span></div>';
-  }).join('');
-  return wrap+inner+'</div>';
+function MG(g,items){
+  return`<div class="mg">${items.map(t=>{const o=(multi[g]||[]).includes(t.id);return`<div class="mo${o?' on':''}" onclick="tm('${g}','${t.id}')"><div class="mc${o?' on':''}">${o?'<svg width="8" height="8" viewBox="0 0 12 12" fill="none"><path d="M2 6.5L4.5 9L10 3" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>':''}</div><span>${t.l}</span></div>`;}).join('')}</div>`;
 }
 function DE(id){
   const on=done[id];
-  return`<div class="de${on?' on':''}" onclick="mark('${id}')" title="${on?'Done   well earned':'Tap the corner to mark this complete'}"><svg width="28" height="28" viewBox="0 0 32 32"><path d="M32 0 L32 32 L0 32 Z" fill="${on?'#8BA89A':'rgba(139,168,154,0.09)'}" stroke="${on?'#6E8E7E':'rgba(139,168,154,0.22)'}" stroke-width="0.5"/>${on?'<text x="22" y="24" font-size="11" fill="#fff" text-anchor="middle" font-family="Karla,sans-serif" font-weight="600">✓</text>':''}</svg></div>`;
+  return`<div class="de${on?' on':''}" onclick="mark('${id}')" title="${on?'Completed':'Fold to mark complete'}"><svg width="28" height="28" viewBox="0 0 32 32"><path d="M32 0 L32 32 L0 32 Z" fill="${on?'#8BA89A':'rgba(139,168,154,0.09)'}" stroke="${on?'#6E8E7E':'rgba(139,168,154,0.22)'}" stroke-width="0.5"/>${on?'<text x="22" y="24" font-size="11" fill="#fff" text-anchor="middle" font-family="Karla,sans-serif" font-weight="600">✓</text>':''}</svg></div>`;
 }
 function W(id,prompt,ex){
   const saved=notes[id]||'';
@@ -340,7 +334,7 @@ function Acc(id,title,body){
 
 function pages(){return[
 
-/* 0   COVER */
+/* 0 — COVER */
 `<div class="p">
   <div class="cover-sage">
         <div style="display:flex;align-items:center;justify-content:center;gap:12px">
@@ -352,8 +346,8 @@ function pages(){return[
     </div>
     <div class="c-tagline">Solo travel · moving abroad · building freedom</div>
     <div class="c-title">The 15-Minute Solo Travel<br/><em>Confidence Blueprint</em></div>
-    <div class="c-desc1">For the woman who is done letting other people's fear make her decisions.</div>
-    <div class="c-desc2" style="color:var(--white)">You know what you want. This is where you come back to that   clearly, on your own terms   and move.</div>
+    <div class="c-desc1">For the woman who already wants this but keeps letting other people's questions drown out her own voice.</div>
+    <div class="c-desc2">It's time to block out the noise, hear yourself again, and move.</div>
     <div class="c-divider"></div>
     <div class="c-stats">
       <div style="text-align:center"><div class="c-stat-n">10</div><div class="c-stat-l">Questions</div></div>
@@ -372,7 +366,7 @@ function pages(){return[
   </div>
 </div>`,
 
-/* 1   TOC */
+/* 1 — TOC */
 `<div class="p"><div class="toc">
   <div>
     <div class="toc-title">What's <em>inside</em></div>
@@ -392,7 +386,7 @@ function pages(){return[
   <div style="font-family:'Abhaya Libre',serif;font-style:italic;font-size:11px;color:var(--muted);text-align:center;padding-bottom:4px">Tap any section to jump directly to it.</div>
 </div></div>`,
 
-/* 2   OPENING */
+/* 2 — OPENING */
 `<div class="p">
   <div class="ph"><div class="pl">Before we begin</div>
     <div class="pt">Before you talk yourself<br/><em>out of this</em></div>
@@ -409,7 +403,7 @@ function pages(){return[
   </div>
 </div>`,
 
-/* 3   EXERCISE 1 */
+/* 3 — EXERCISE 1 */
 `<div class="p">
   <div class="ph"><div class="pl">Exercise 1 of 7</div>
     <div class="pt">Before the doubt, there<br/><em>was a reason</em></div>
@@ -430,7 +424,7 @@ function pages(){return[
   </div>
 </div>`,
 
-/* 4   EXERCISE 2 */
+/* 4 — EXERCISE 2 */
 `<div class="p">
   <div class="ph"><div class="pl">Exercise 2 of 7</div>
     <div class="pt">Name the doubt.<br/><em>Don't let it run the show.</em></div>
@@ -439,14 +433,21 @@ function pages(){return[
     <div class="it">Fear does not need to disappear for you to move forward. It just does not get to decide. Let's see exactly what we are working with.</div>
     <div class="ec">
       <div class="eb"><span class="exnum">2.</span> What doubts have shown up?</div>
-      ${MG('doubts',[{id:'safe',l:'Is it safe?'},{id:'alone',l:'Being alone'},{id:'money',l:'Money / cost'},{id:'judge',l:'What people think'},{id:'ready',l:'Am I even ready?'},{id:'plan',l:'No plan yet'}],3)}
+      ${MG('doubts',[
+        {id:'safe',l:'Is it safe?'},
+        {id:'alone',l:'Being alone'},
+        {id:'money',l:'Money / cost'},
+        {id:'judge',l:'What people think'},
+        {id:'ready',l:'Am I even ready?'},
+        {id:'plan',l:'No plan yet'}
+      ])}
       ${DE('ex2')}
     </div>
     ${W('ex2','Pick one doubt. Is this a fact or a feeling dressed up as a fact? Write one grounded thought to replace it. Not toxic positivity, just something true.','I am scared of being alone, but I have handled hard things before and I can handle this too.')}
   </div>
 </div>`,
 
-/* 5   EXERCISE 3 Q1 Q2 Q3 */
+/* 5 — EXERCISE 3 Q1 Q2 Q3 */
 `<div class="p">
   <div class="ph"><div class="pl">Exercise 3 of 7</div>
     <div class="pt">What people ask <em>and what they really mean</em></div>
@@ -475,8 +476,8 @@ function pages(){return[
       'Aren\'t you scared? What if something actually goes wrong?',
       '"I would be terrified. I can\'t imagine doing this."',
       'Does this come up for you?',
-      ['Yes, I am actually terrified','Yes, but doing it scared anyway','Not at all'],
-      {'Yes, I am actually terrified':'Good. That is honest. The fear is real and going anyway is the whole point. Terrified and going is not a contradiction. It is the decision.',
+      ['Yes, I\'m actually terrified','Yes, but doing it scared anyway','Not at all'],
+      {'Yes, I\'m actually terrified':'Good. That is honest. The fear is real and going anyway is the whole point. Terrified and going is not a contradiction. It is the decision.',
        'Yes, but doing it scared anyway':'This is exactly the energy. Fear and forward motion live in the same body. You already know the difference.',
        'Not at all':'Then you are further along than you think. Trust that and keep moving.'}
     )}
@@ -484,7 +485,7 @@ function pages(){return[
   </div>
 </div>`,
 
-/* 6   EXERCISE 3 Q4 Q5 */
+/* 6 — EXERCISE 3 Q4 Q5 */
 `<div class="p">
   <div class="ph"><div class="pl">Exercise 3 of 7, continued</div>
     <div class="pt">What people ask <em>and what they really mean</em></div>
@@ -494,10 +495,10 @@ function pages(){return[
       'Do you know anyone there? What are you going to do if you get lonely?',
       '"I would feel isolated. I need people around me to feel okay."',
       'Has this thought crossed your mind?',
-      ['Yes, it actually scares me','It has popped in and out','I have not thought about it'],
+      ['Yes, it actually scares me','It has popped in and out','I haven\'t thought about it'],
       {'Yes, it actually scares me':'Loneliness on the road is real and it is also temporary. It is often where the most unexpected connections begin. The regret of not going tends to last longer.',
        'It has popped in and out':'Worth preparing for, not by avoiding solo travel but by learning how to be with yourself. That is a skill and one of the most valuable ones you can build.',
-       'I have not thought about it':'You are already comfortable in your own company. That is the whole foundation of this.'}
+       'I haven\'t thought about it':'You are already comfortable in your own company. That is the whole foundation of this.'}
     )}
     ${QC('q5','5.',
       'Is this really the right time? What about your career, your relationship, your life?',
@@ -511,7 +512,7 @@ function pages(){return[
   </div>
 </div>`,
 
-/* 7   EXERCISE 4 safety intro */
+/* 7 — EXERCISE 4 safety intro */
 `<div class="p">
   <div class="ph"><div class="pl">Exercise 4 of 7</div>
     <div class="pt">Let's talk about safety<br/><em>clearly, not fearfully</em></div>
@@ -532,7 +533,7 @@ function pages(){return[
   </div>
 </div>`,
 
-/* 8   EXERCISE 4 safety table */
+/* 8 — EXERCISE 4 safety table */
 `<div class="p">
   <div class="ph"><div class="pl">Exercise 4 of 7, continued</div>
     <div class="pt">Your <em>safety comparison</em></div>
@@ -550,11 +551,10 @@ function pages(){return[
       </tbody>
     </table>
     ${W('ex4b','Write two or three things you can do to feel more prepared. Not to eliminate risk, to feel equipped.','Download maps offline. Register with my embassy. Tell two people my itinerary.')}
-    <div style="font-family:'Abhaya Libre',serif;font-style:italic;font-size:11px;color:#bb9c9e;text-align:center;padding:8px 0 2px;border-top:1px solid var(--border);flex-shrink:0">You are halfway through. The hardest questions are already behind you.</div>
   </div>
 </div>`,
 
-/* 9   EXERCISE 5 */
+/* 9 — EXERCISE 5 */
 `<div class="p">
   <div class="ph"><div class="pl">Exercise 5 of 7</div>
     <div class="pt">Get clear on what<br/><em>you're actually doing</em></div>
@@ -575,7 +575,7 @@ function pages(){return[
   </div>
 </div>`,
 
-/* 10   EXERCISE 6 family   accordion */
+/* 10 — EXERCISE 6 family — accordion */
 `<div class="p">
   <div class="ph"><div class="pl">Exercise 6 of 7</div>
     <div class="pt">When it's the people<br/><em>who matter most</em></div>
@@ -592,7 +592,7 @@ function pages(){return[
   </div>
 </div>`,
 
-/* 11   EXERCISE 7 money */
+/* 11 — EXERCISE 7 money */
 `<div class="p">
   <div class="ph"><div class="pl">Exercise 7 of 7</div>
     <div class="pt">The question no one<br/><em>wants to ask out loud</em></div>
@@ -613,7 +613,7 @@ function pages(){return[
   </div>
 </div>`,
 
-/* 12   BLUEPRINT */
+/* 12 — BLUEPRINT */
 `<div class="p">
   <div class="ph"><div class="pl">Your blueprint</div>
     <div class="pt">Fill this in and<br/><em>make it yours</em></div>
@@ -631,11 +631,11 @@ function pages(){return[
       ${Slider('s6','Navigating the people I love')}
       ${Slider('s7','The money question feels manageable')}
     </div>
-    <div id="blueprint-diagnosis" style="font-family:'Abhaya Libre',serif;font-size:11.5px;line-height:1.7;color:var(--sage-dark);font-style:italic;text-align:center;padding:7px 4px 2px;flex-shrink:0">${(()=>{const vals=Object.values(sliders||{});if(!vals.length)return'Move the sliders above to see your reading.';const avg=vals.reduce((a,b)=>a+b,0)/vals.length;if(avg>=8)return'You are solid. The clarity is there. Now it is just about the step.';if(avg>=5)return'You have more ground than you think. A few things still need attention   and you already know which ones.';return'You are at the beginning, and that is exactly the right place to start. Bring what you found here into the next page.';})()}</div>
+    ${SC('Screenshot this once you have filled it in. Come back to it when the doubt gets loud. This is your anchor.')}
   </div>
 </div>`,
 
-/* 13   TRAVEL OPTIONS */
+/* 13 — TRAVEL OPTIONS */
 `<div class="p">
   <div class="ph"><div class="pl">A reminder</div>
     <div class="pt">It doesn't have to be<br/><em>big or expensive</em></div>
@@ -655,104 +655,38 @@ function pages(){return[
   </div>
 </div>`,
 
-/* 14   FINAL QUOTE (emotional peak before CTA) */
+/* 14 — FINAL QUOTE (emotional peak before CTA) */
 `<div class="p">
   <div class="cover-sage" style="justify-content:center;gap:14px">
-    <div style="font-family:'Jim Nightshade',cursive;font-size:40px;color:var(--white);line-height:1;text-align:center">You did it.</div>
-    <div style="font-family:'Abhaya Libre',serif;font-style:italic;font-size:13px;color:var(--charcoal);line-height:1.85;max-width:285px;text-align:center">You have done something most people never do   you sat with the doubt and answered it honestly, on your own terms. That is not small. That is the whole thing.</div>
+    <div style="font-family:'Jim Nightshade',cursive;font-size:40px;color:var(--white);line-height:1;text-align:center">A final note</div>
+    <div style="font-family:'Abhaya Libre',serif;font-style:italic;font-size:13.5px;color:var(--charcoal);line-height:1.85;max-width:280px;text-align:center">"You do not need everyone's approval. You do not need the whole plan. You just need to trust yourself enough to take the first step."</div>
     <div style="width:34px;height:1px;background:rgba(255,255,255,0.28)"></div>
-    <div style="font-family:'Abhaya Libre',serif;font-style:italic;font-size:12px;color:rgba(255,255,255,0.88);line-height:1.75;max-width:275px;text-align:center">The conversation with the people you love is going to be easier now. Not because it will not be hard   but because you have the answers. You know what they are really saying when they ask those questions. And you know what you actually want.</div>
-    <div style="width:34px;height:1px;background:rgba(255,255,255,0.28)"></div>
-    <div style="font-family:'Abhaya Libre',sans-serif;font-size:8.5px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:#bb9c9e">Kairos Destinara by Creativa Mari</div>
+    <div style="font-family:'Abhaya Libre',sans-serif;font-size:8.5px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:rgba(255,255,255,0.48)">Kairos Destinara by Creativa Mari</div>
   </div>
-  <div class="cover-white" style="text-align:center">
-    <div style="font-family:'Abhaya Libre',serif;font-size:12.5px;color:var(--charcoal);margin-bottom:3px">You did the thinking. Now take it with you.</div>
-    <div style="font-family:'Abhaya Libre',serif;font-style:italic;font-size:12px;color:var(--sage-dark)">Save your answers as a file   next page →</div>
+  <div class="cover-white">
+    <div style="font-family:'Abhaya Libre',serif;font-size:13px;color:var(--charcoal);margin-bottom:3px">You have done the work on paper.</div>
+    <div style="font-family:'Abhaya Libre',serif;font-style:italic;font-size:13px;color:var(--sage-dark)">Now let's do the work in practice.</div>
   </div>
 </div>`,
 
-/* 15   CTA */
+/* 15 — CTA */
 `<div class="p">
-  <div class="fsage" style="gap:10px;padding:18px 24px">
-    <div style="font-family:'Abhaya Libre',sans-serif;font-size:8px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--charcoal);margin-bottom:2px">Take this with you</div>
-    <div style="font-family:'Jim Nightshade',cursive;font-size:28px;color:var(--white);line-height:1.1;text-align:center">Save your answers.<br/>Come back to them.</div>
-    <div style="font-family:'Abhaya Libre',serif;font-size:11.5px;color:rgba(255,255,255,0.88);line-height:1.7;max-width:290px;text-align:center">Your answers live in this session only. Download your summary so they don't disappear when you close the tab. Come back to it whenever the doubt gets loud again.</div>
-    <button onclick="generatePDF()" class="btnw" style="margin-top:2px">Download my answers &nbsp;↓</button>
-    <div style="width:34px;height:1px;background:rgba(255,255,255,0.2);margin:4px 0"></div>
-    <div style="font-family:'Abhaya Libre',sans-serif;font-size:8px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--charcoal);margin-bottom:4px">What do you need next?</div>
-    <div style="font-family:'Abhaya Libre',serif;font-size:11px;color:rgba(255,255,255,0.85);line-height:1.6;max-width:285px;text-align:center;margin-bottom:6px">I am building tools for every step of this journey. Tell me where you are and I'll make sure what I build actually serves you.</div>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:5px;width:100%;max-width:290px" id="need-grid">
-      ${[['Planning a solo trip or travel','https://tally.so/r/RG88EP'],['(Thinking about) moving abroad','https://tally.so/r/2EO1og'],['Working remotely / building my online income','https://tally.so/r/yPej7d'],['I am traveling, I want a community','https://tally.so/r/VLovAM']].map(([t,u],i)=>`<div id="need-${i}" onclick="pickNeed(${i},'${u}')" style="font-family:'Abhaya Libre',sans-serif;font-size:9px;font-weight:600;letter-spacing:0.5px;color:var(--charcoal);background:var(--white);padding:7px 8px;text-align:center;cursor:pointer;border:1.5px solid var(--white);transition:all .15s">${t}</div>`).join('')}
+  <div class="fsage">
+    <div style="font-family:'Abhaya Libre',sans-serif;font-size:8px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--charcoal);margin-bottom:8px">What comes next</div>
+    <div style="font-family:'Jim Nightshade',cursive;font-size:30px;color:var(--white);line-height:1.1;margin-bottom:8px;text-align:center">You don't have to<br/>do this alone</div>
+    <div style="font-family:'Abhaya Libre',serif;font-size:12.5px;color:rgba(255,255,255,0.88);line-height:1.75;max-width:295px;text-align:center;margin-bottom:10px">I am building a space for women who are thinking about traveling, dealing with doubt, and wanting to be part of a community that helps you take the next step, whether that is solo travel, a solo trip, moving abroad, a career transition, or building that life of freedom to make it all possible.</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:12px;width:100%;max-width:280px">
+      ${['30-day starter kit','Destination guides','Real conversations','Tools to move forward'].map(t=>`<div style="font-family:'Abhaya Libre',sans-serif;font-size:9px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--charcoal);background:var(--white);padding:5px 8px;text-align:center">${t}</div>`).join('')}
     </div>
-    <div id="need-confirm" style="font-family:'Abhaya Libre',serif;font-style:italic;font-size:10.5px;color:rgba(255,255,255,0.6);min-height:16px;text-align:center"></div>
-    <a href="https://www.instagram.com/kairosdestinara/" target="_blank" style="font-family:'Abhaya Libre',sans-serif;font-size:8.5px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--charcoal);text-decoration:none;margin-top:2px">Follow along on Instagram →</a>
+    <a href="https://www.skool.com/kairos-destinara-8118/about" target="_blank" class="btnw">Join the community &nbsp;&#187;</a>
+    <div style="margin-top:8px;font-family:'Abhaya Libre',sans-serif;font-size:9.5px;color:rgba(255,255,255,0.55)">or copy: <span style="color:rgba(255,255,255,0.8);font-weight:600;user-select:all">https://www.skool.com/kairos-destinara-8118/about</span></div>
   </div>
-  <div style="background:var(--white);padding:12px 28px 14px;text-align:center;flex-shrink:0">
-    <div style="font-family:'Abhaya Libre',serif;font-style:italic;font-size:12.5px;color:#bb9c9e;line-height:1.7">You already know what you want. You just proved it.</div>
+  <div style="background:var(--white);padding:14px 28px 16px;text-align:center;flex-shrink:0">
+    <div style="font-family:'Abhaya Libre',serif;font-style:italic;font-size:13px;color:#bb9c9e;line-height:1.75">You did the work on paper. Now let's move and take action.</div>
   </div>
 </div>`
 
 ];}
-
-function pickNeed(i,url){
-  const confirms=['Planning a solo trip. Tell me more so I can build what you need.','Moving abroad. Tell me where you are in the process.','Working remotely or building online. Tell me your current situation.','Traveling and want your people. Tell me what community means for you.'];
-  document.querySelectorAll('[id^="need-"]').forEach(el=>{
-    if(el.id==='need-confirm'||el.id==='need-grid')return;
-    const idx=parseInt(el.id.replace('need-',''));
-    el.style.border=idx===i?'1.5px solid #6E8E7E':'1.5px solid var(--white)';
-    el.style.background=idx===i?'#EEF2EF':'var(--white)';
-  });
-  const c=document.getElementById('need-confirm');
-  if(c){c.textContent=confirms[i]||'';c.style.color='rgba(255,255,255,0.85)';}
-  if(url){setTimeout(function(){window.open(url,'_blank');},400);}
-}
-
-function generatePDF(){
-  const lines=[];
-  lines.push('THE 15-MINUTE SOLO TRAVEL CONFIDENCE BLUEPRINT');
-  lines.push('For the woman who is done letting other people\'s fear make her decisions.');
-  lines.push('Kairos Destinara by Creativa Mari');
-  lines.push('');lines.push('YOUR ANSWERS');
-  lines.push('────────────────────────────────────────');lines.push('');
-  const anchorMap={freedom:'Freedom   space to move, breathe, decide for yourself',reset:'A reset   a fresh start, a new chapter',prove:'Prove something   to yourself, not anyone else',explore:'Pure curiosity   you just want to go and see'};
-  if(sel['anchor'])lines.push('1. What was pulling you toward this?\n   → '+anchorMap[sel['anchor']]);
-  if(notes['ex1'])lines.push('   Your words: '+notes['ex1']);
-  lines.push('');
-  const doubtMap={safe:'Is it safe?',alone:'Being alone',money:'Money / cost',judge:'What people think',ready:'Am I even ready?',plan:'No plan yet'};
-  if(multi['doubts']&&multi['doubts'].length)lines.push('2. Doubts that showed up:\n   → '+(multi['doubts']||[]).map(d=>doubtMap[d]||d).join(', '));
-  if(notes['ex2'])lines.push('   Your reframe: '+notes['ex2']);
-  lines.push('');
-  ['q1','q2','q3','q4','q5'].forEach((q,i)=>{if(qpick[q])lines.push(`3. Question ${i+1}   you answered: ${qpick[q]}`);});
-  lines.push('');
-  if(sel['safety'])lines.push('4. What felt most useful: '+sel['safety']);
-  if(notes['ex4b'])lines.push('   How you will prepare: '+notes['ex4b']);
-  lines.push('');
-  const stepMap={trip:'A solo trip   testing the water',travel:'Extended travel   weeks or months',abroad:'Moving abroad   a long-term lifestyle shift',unsure:'Still shaping it'};
-  if(sel['stepkind'])lines.push('5. The kind of step I am taking:\n   → '+stepMap[sel['stepkind']]);
-  if(notes['ex5'])lines.push('   Your honest sentence: '+notes['ex5']);
-  lines.push('');
-  if(notes['ex6'])lines.push('6. The person and what they are really saying:\n   '+notes['ex6']);
-  lines.push('');
-  const moneyMap={save:'Save and plan',remote:'Work remotely',build:'Build something',transition:'In transition'};
-  if(sel['money'])lines.push('7. What feels closest to your reality:\n   → '+moneyMap[sel['money']]);
-  if(notes['ex7'])lines.push('   The real answer: '+notes['ex7']);
-  lines.push('');lines.push('────────────────────────────────────────');
-  lines.push('YOUR CONFIDENCE BLUEPRINT SCORES');lines.push('');
-  const sliderLabels={s1:'Why I want this, my reason is clear',s2:'My doubts are named, not running the show',s3:'Handling the questions people throw at me',s4:'I understand the safety picture',s5:'Clarity on what kind of step I am taking',s6:'Navigating the people I love',s7:'The money question feels manageable'};
-  Object.entries(sliderLabels).forEach(([k,label])=>{
-    const val=sliders[k]||0;
-    lines.push(`${label}\n   ${'█'.repeat(val)+'░'.repeat(10-val)} ${val}/10`);
-  });
-  lines.push('');lines.push('────────────────────────────────────────');
-  lines.push('Come back to this whenever the doubt gets loud.');
-  lines.push('You already did the thinking. Trust it.');lines.push('');
-  lines.push('© Kairos Destinara by Creativa Mari   kairosdestinara on Instagram');
-  const blob=new Blob([lines.join('\n')],{type:'text/plain'});
-  const url=URL.createObjectURL(blob);
-  const a=document.createElement('a');
-  a.href=url;a.download='my-confidence-blueprint.txt';
-  document.body.appendChild(a);a.click();document.body.removeChild(a);URL.revokeObjectURL(url);
-}
 
 function renderPage(){
   const pw=document.getElementById('page-wrap');
